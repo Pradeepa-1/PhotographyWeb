@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rowdies", sans-serif;
+}
+
+.navbar {
+  background-color: #ffffffcc;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+  height: 50px;
+}
+
+.nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #ff7f9d !important;
+}
+
+/* Hero Carousel */
+.hero-carousel {
+  position: relative;
+  margin-top: 70px;
+}
+.hero-img {
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(75%);
+}
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+.carousel-caption h1 {
+  font-size: 3.5rem;
+  animation: fadeInDown 1.5s ease;
+}
+.carousel-caption p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  animation: fadeInUp 1.5s ease;
+}
+
+/* Gallery */
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Quotes */
+.quote {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+.final-quote {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e63946;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

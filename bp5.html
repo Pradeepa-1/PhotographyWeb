@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>True shadow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Rowdies', sans-serif;
+      background-color: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar {
+      background-color: #ffffffcc;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .navbar-brand img { height: 50px; width: auto; }
+    .navbar-nav .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .navbar-nav .nav-link:hover { color: #ff7f9d !important; }
+
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      height:650px;
+      background: url('https://crystallinestudio.com/image_gallery_big/Crystalline-photography-1242.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+
+    /* Quotes */
+    .quote {
+      text-align: center;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin: 60px auto;
+      max-width: 800px;
+      color: #555;
+    }
+
+    /* Puzzle Gallery */
+    .gallery {
+      padding: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery .col-md-4,
+    .gallery .col-md-3,
+    .gallery .col-md-6 {
+      margin-bottom: 20px;
+    }
+     .final-quote {
+      background: linear-gradient(to bottom right, #fff5f7, #ffeef1);
+      font-family: 'Dancing Script', cursive;
+      color: #e27a19;
+    }
+
+    .final-quote h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .final-quote p {
+      font-size: 1.3rem;
+      font-family: 'Rowdies', sans-serif;
+      color: #444;
+    }
+    
+
+    .footer {
+  background-color: #3a3837;
+  color: #fff;
+  padding: 60px 0 30px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+
+.footer h5 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.footer input, .footer button {
+  border-radius: 0;
+}
+
+.footer input {
+  background-color: #111;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+.footer input:focus {
+  background-color: #111;
+  color: #fff;
+  border-color: #777;
+  box-shadow: none;
+}
+
+.footer button {
+  background-color: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  width: 100%;
+  padding: 10px 0;
+  transition: 0.3s;
+}
+
+.footer button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.footer .social-icons a {
+  color: #ccc;
+  font-size: 18px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer .social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #777;
+}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="https://www.trueshadesphotography.com/wp-content/uploads/2022/07/for-website-icon-png-fin.png" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+     <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link fw-bold" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="bp2.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active fw-bold" href="bp3.html">Booking</a></li>
+        <li class="nav-item dropdown">
+       <a class="nav-link dropdown-toggle fw-bold" href="#" data-bs-toggle="dropdown">Happy moments</a>
+       <ul class="dropdown-menu">
+     <li><a class="dropdown-item fw-bold" href="bp5.html">Clients Album</a></li>
+     <li><a class="dropdown-item fw-bold" href="bp5.html">Clients Album</a></li>
+  </ul>
+</li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-text">
+      <h1 class="mt-2">Clients Album 💞</h1>
+      <p class="fs-3 mt-3">Every moment, every smile, every heartbeat — captured forever</p>
+    </div>
+  </section>
+
+  <!-- 3 qu -->
+  <div class="quote fw-bold fs-3">
+    <p>Every smile, every glance, every heartbeat captured in frames.</p>
+    <p>These are not just photos — they are emotions frozen in time.</p>
+    <p>Welcome to our world of love stories, forever alive. 💖</p>
+  </div>
+
+  <!-- gallery 10 img -->
+  <div class="container gallery">
+    <div class="row">
+      <div class="col-md-6"><img src="https://images.squarespace-cdn.com/content/v1/57cec0d1d1758e8b0e828234/1479519963101-UYX7JV8LP3SUSQM3FTOD/2015-07-19_0004.JPG?format=1500w" alt=""></div>
+      <div class="col-md-3"><img src="https://dstudios.in/wp-content/uploads/2024/06/Nila-Vajrvan-engagement-1024x683.jpg" alt=""></div>
+      <div class="col-md-3"><img src="https://media.istockphoto.com/id/2196047452/photo/a-gold-thali-pendant-placed-on-the-brides-palm-hold-by-groom-south-indian-hindu-wedding.jpg?s=612x612&w=0&k=20&c=hVhRupVOwKqf85NKaA12tzSZbvuOTIVGmGENC8QwiKQ=" alt=""></div>
+      <div class="col-md-4"><img src="https://www.jaihindhphotography.com/wp-content/uploads/2024/04/Tamil-Brahmin-Wedding-Photography-75-1024x717.jpg" alt=""></div>
+      <div class="col-md-4"><img src="https://image.wedmegood.com/resized/720X/uploads/member/715771/1758619418_12.jpg" alt=""></div>
+      <div class="col-md-4"><img src="https://cdn0.weddingwire.in/vendor/4309/3_2/1280/jpg/020-bsnapsphotography_15_64309.jpeg" alt=""></div>
+      <div class="col-md-3"><img src="https://cdn0.weddingwire.in/vendor/6007/3_2/960/jpg/capture-photography-3_15_256007-1568630309.jpeg" alt=""></div>
+      <div class="col-md-3"><img src="https://media.istockphoto.com/id/2168707868/photo/indian-couple-holding-hand-close-up-in-wedding-ceremony.jpg?s=612x612&w=0&k=20&c=ZIz18bUyWZaJwmiKs9CbxPhanXR7rbvsEpIrECNMvKo=" alt=""></div>
+      <div class="col-md-6"><img src="https://www.adamsweddingphotography.com/wp-content/uploads/2016/08/tamil-wedding-photography-99.jpg" alt=""></div>
+    </div>
+  </div>
+
+  <!-- 2 Line  -->
+  <div class="quote fw-bold fs-3">
+    <p>Because every couple has their own rhythm, their own heartbeat,</p>
+    <p>and we make sure it’s beautifully captured forever. 💍</p>
+  </div>
+
+  <!-- gallery 2 -->
+  <div class="container gallery">
+    <div class="row">
+      <div class="col-md-4"><img src="https://jermainechandra.com/wp-content/uploads/2018/05/052-best-tamil-hindu-wedding-photographer-in-london.jpg" alt=""></div>
+      <div class="col-md-4"><img src="https://camrinfilms.com/photos/Hindu-wedding-photos-varun-and-sindhuja%2012.jpg" alt=""></div>
+      <div class="col-md-4"><img src="https://dsphotography.info/wp-content/uploads/2025/02/DSS_7632-1024x683.jpg" alt=""></div>
+      <div class="col-md-6"><img src="https://camrinfilms.com/photos/Aravind%20Shyma%20Wedding_Photo%20(12).jpg" alt=""></div>
+      <div class="col-md-3"><img src="https://camrinfilms.com/photos/13.jpg" alt=""></div>
+      <div class="col-md-3"><img src="https://camrinfilms.com/photos/Aravind%20Shyma%20Wedding_Photo%20(16).jpg" alt=""></div>
+      <div class="col-md-3"><img src="https://bhalajephotography.com/wp-content/uploads/2021/05/0597.jpg-HP.jpg" alt=""></div>
+      <div class="col-md-3"><img src="https://i.pinimg.com/originals/40/6e/77/406e77d77b1fe921c78cc4f54a29191f.jpg" alt=""></div>
+      <div class="col-md-6"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dGFtaWwlMjB3ZWRkaW5nfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000" alt=""></div>
+    </div>
+  </div>
+    <section class="final-quote text-center py-5 fw-bold fs-3 ">
+    <h2>“Two souls, one story — captured in timeless frames.” ✨</h2>
+    <p>Because love deserves to be seen, felt, and remembered forever. 💕</p>
+  </section>
+<!-- footer -->
+ <footer class="footer text-center">
+  <div class="container">
+    <div class="row gy-4">
+      <!--section bp3 -->
+      <div class="col-md-4">
+        <h5>Don't Miss Out</h5>
+        <p>Sign up for our latest updates, photography tips & exclusive offers.</p>
+        <form>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Enter Your Email Address" required>
+          </div>
+          <div class="mb-3">
+            <input type="date" class="form-control" placeholder="Your Birthday">
+          </div>
+          <button type="submit" class="btn">SIGN UP</button>
+        </form>
+        <div class="social-icons mt-4">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2">
+        <h5>Company</h5>
+        <a href="#">About</a>
+        <a href="#">The Photographer</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="col-md-3">
+        <h5>Support</h5>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="col-md-3">
+        <h5>Explore</h5>
+        <a href="#">Wedding Shoots</a>
+        <a href="#">Portraits</a>
+        <a href="#">Nature</a>
+        <a href="#">true shadow</a>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+        <a href="#">Site Map</a> | 
+        <a href="#">Privacy</a> | 
+        <a href="#">Terms</a> | 
+        <a href="#">Contact</a>
+      </div>
+      <p class="mt-3 mb-0">© 2025 True shades Photography Studio | All Rights Reserved</p>
+    </div>
+  </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>  
+</html>

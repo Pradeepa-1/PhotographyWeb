@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>True shadow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #fff9f8;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+
+      background-color: #ffffffcc;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-brand img {
+      height: 50px;
+      width: auto;
+    }
+
+    .navbar-nav .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #ff7f9d !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                  url('https://www.manyavar.com/on/demandware.static/-/Library-Sites-ManyavarSharedLibrary/default/dw0f5e71ad/Wedding%20Photography%20Ideas%20for%20Modern%20Couple_D.jpg') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .btn-main {
+      background-color: #ad5c26;
+      border: none;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn-main:hover {
+      background-color: #fff;
+      color: #ff7f9d;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      font-weight: 700;
+      color: #222;
+    }
+    .wedding-collage {
+  background-color: #fff9fb;
+}
+
+.wedding-collage h2 {
+  font-family: "Rowdies", sans-serif;
+  color: #e63946;
+  letter-spacing: 1px;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+
+    p.section-subtitle {
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    .service-card {
+      background-color: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .service-card img {
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .book-section {
+      background-color: #fff;
+      border-radius: 25px;
+      padding: 60px 30px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      background-color: #111;
+      color: #fff;
+      padding: 60px 0 30px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: #ff7f9d;
+    }
+
+    footer .social-icons a {
+      font-size: 20px;
+      margin-right: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- container -->
+<!-- Navbar with Logo -->
+<nav class="navbar navbar-expand-lg fixed-top ">
+  <div class="container">
+    <!-- 🔹 Replace the image below with your own logo -->
+    <a class="navbar-brand" href="#">
+      <img src="https://www.trueshadesphotography.com/wp-content/uploads/2022/07/for-website-icon-png-fin.png" alt="Fly High Logo">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link fw-bold" href="./index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="./bp2.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="bp3.html">Book</a></li>
+       <li class="nav-item dropdown">
+       <a class="nav-link dropdown-toggle fw-bold" href="#" data-bs-toggle="dropdown">Happy moments</a>
+       <ul class="dropdown-menu">
+    
+    <li><a class="dropdown-item fw-bold" href="bp4.html">Candid Moment</a></li>
+    <li><a class="dropdown-item fw-bold" href="bp5.html">Clients Album</a></li>
+  </ul>
+</li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="text-center">
+    <h1>Capture the Magic of Your Wedding Day</h1>
+    <p>Love. Laughter. Lifetime Memories — beautifully preserved forever.</p>
+    <a href="bp3.html" class="btn btn-main mt-4">Book Your Session</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="py-5" id="services">
+  <div class="container text-center">
+    <h2 class="mb-3">Our Wedding Services</h2>
+    <p class="section-subtitle">From pre-wedding shoots to the big day — we capture it all.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="https://i.pinimg.com/736x/1a/a8/33/1aa8331d46ed54e8afd990f1dab5c23b.jpg" alt="">
+          <div class="p-4">
+            <h5>Pre-Wedding</h5>
+            <p class="text-muted">Romantic sessions before your big day to freeze your love story in timeless frames.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="https://images.squarespace-cdn.com/content/v1/51524b00e4b08929f42abcfc/1526391223044-2YKCFGUSIQ29BOBBJJ7I/180505-RJ-5879.jpg?format=2500w" alt="">
+          <div class="p-4">
+            <h5>Wedding Day</h5>
+            <p class="text-muted">We capture every ritual, every smile, and every tear of joy as your story unfolds.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="https://static.wixstatic.com/media/f996a7_fe62966062ee4673a01c3559c3a5cf4f~mv2.webp/v1/fill/w_614,h_448,al_c,q_90,enc_avif,quality_auto/f996a7_fe62966062ee4673a01c3559c3a5cf4f~mv2.webp" alt="">
+          <div class="p-4">
+            <h5>Post-Wedding</h5>
+            <p class="text-muted">Cherish your togetherness with creative couple shoots after your wedding celebration.</p>
+          </div>
+          
+          
+        </div>
+        
+      </div>
+  </div>
+</section>
+<section class="wedding-collage py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Wedding Moments Gallery</h2>
+
+    <div class="row g-3">
+      <!--img 1 -->
+      <div class="col-md-4 col-sm-6">
+        <img src="https://images.unsplash.com/photo-1678705902081-5d55ab847046?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGFtaWwlMjB3ZWRkaW5nfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 1">
+      </div>
+
+      <!-- img 2 -->
+      <div class="col-md-4 col-sm-6">
+        <img src="https://crystallinestudio.com/images/2--Tamil-Hindu%20pic.jpg" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 2">
+      </div>
+
+      <!-- Img 3 -->
+      <div class="col-md-4 col-sm-6">
+        <img src="https://richhowman.com/wp-content/uploads/2021/06/Tamil-Hindu-Wedding-Photographer-97-1242x828.jpg" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 3">
+      </div>
+
+      <!-- Img 4 -->
+      <div class="col-md-6 col-sm-6">
+        <img src="https://images.squarespace-cdn.com/content/v1/64098fbbd21dd971ed1f5028/1678693381697-O5K9TGKB4JVZJVXR5PCB/18-Hindu-Wedding-photographer-Srilanka.jpg" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 4">
+      </div>
+
+      <!-- img 5 -->
+      <div class="col-md-3 col-sm-6">
+        <img src="https://www.yabeshphotography.com/wp-content/uploads/2023/04/Brahmin-Wedding-Photography-13.png" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 5">
+      </div>
+
+      <!-- img 6 -->
+      <div class="col-md-3 col-sm-6">
+        <img src="https://www.akphotographyarun.com/wp-content/uploads/2023/12/Gowtham-and-Lakshmis-Timeless-Wedding-Photography-in-Coimbatore-13.jpg" 
+             class="img-fluid rounded shadow gallery-img" alt="Wedding 6">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Team 3 box-->
+<section class="py-5 bg-white">
+  <div class="container text-center">
+    <h2 class="mb-4">Meet Our Team</h2>
+    <p class="text-muted mb-5">The creative minds and hearts behind every perfect shot.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj8oncH29G2-o_jP2Rq39gfukl02fJFruf5w&s" class="card-img-top" alt="Photographer 1">
+          <div class="card-body">
+            <h5 class="card-title">Arun Kumar</h5>
+            <p class="card-text text-muted">Lead Photographer</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://content.jdmagicbox.com/comp/remote/b6/9999p3473.3473.171223195313.j3b6/catalogue/jyoti-photography-service-chakdah-wedding-photographers-lnxazgapck.jpg" class="card-img-top" alt="Photographer 2">
+          <div class="card-body">
+            <h5 class="card-title"> Joseph</h5>
+            <p class="card-text text-muted">Creative Director</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://content.jdmagicbox.com/comp/akola/x5/9999px724.x724.140515210009.v4x5/catalogue/rajrajeshree-studio-akola-ho-akola-photographers-n0f9ple9mj.jpg" class="card-img-top" alt="Photographer 3">
+          <div class="card-body">
+            <h5 class="card-title">Ravi Iyer</h5>
+            <p class="card-text text-muted">Candid Expert</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Booking box -->
+<section class="py-5" id="book">
+  <div class="container">
+    <div class="book-section text-center">
+      <h2>Book Your Dream Shoot</h2>
+      <p class="section-subtitle">Select the package that best fits your love story.</p>
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="service-card p-3">
+            <h5>Basic Package</h5>
+            <p>Pre-wedding & Candid Photography</p>
+            <h4 class="text-dark">$499</h4>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card p-3">
+            <h5>Premium Package</h5>
+            <p>Full-Day Coverage & Album</p>
+            <h4 class="text-dark">$999</h4>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card p-3">
+            <h5>Luxury Package</h5>
+            <p>All Events + Highlight Film</p>
+            <h4 class="text-dark">$1499</h4>
+          </div>
+        </div>
+      </div>
+      <a href="bp3.html" class="btn btn-main mt-4">Book Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+  <div class="container text-center">
+    <h5 class="fw-bold mb-3">True shadow</h5>
+    <p>📍 Chennai | 📞 +91 90087 34200 | ✉️ info@trueshadesphotography.com</p>
+    <div class="social-icons mt-3">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+    </div>
+    <hr class="my-4" style="border-color:#444;">
+    <p class="small mb-0">&copy; 2025 True shadow Media. All Rights Reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
